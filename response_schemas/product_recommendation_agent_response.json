@@ -1,0 +1,14 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "699935a6317f68b98913d92d",
+  "description": "Conversational agent that understands user needs, searches the product/service knowledge base, and provides personalized recommendations with explanations, comparisons, and cross-sell suggestions. Maintains conversation context for multi-turn refinement.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string"
+  },
+  "example_response": {
+    "response": "The recommendation response text with product details, comparisons, or follow-up guidance"
+  }
+}
